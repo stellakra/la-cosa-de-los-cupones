@@ -1,0 +1,85 @@
+
+.card-text {
+    text-align: justify;
+}
+
+.card-footer .text-body-secondary {
+    font-size: 16px;
+    white-space: nowrap;
+    text-decoration: line-through;
+}
+
+/*//////////////////////////////////////////////////////////////*/
+
+/* Estilo para el precio oferta */
+.card-footer small:last-child {
+    color: #6235dc;
+    font-size: 19.2px;
+    font-weight: bold;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    align-items: center;
+}
+
+.cupon {
+    justify-content: flex-end;
+    gap: 15px;
+    align-items: center;
+}
+
+/*//////////////////////////////////////////////////////////////*/
+
+/* grilla responsiva pc y celu */
+.row-cols-2 {
+    display: grid;
+    grid-template-columns: 225px;
+    gap: 24px;
+
+}
+
+/*//////////////////////////////////////////////////////////////*/
+
+/* seccion cupon */
+.cupon {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 32px;
+    border-radius: 15px;
+    margin: 32px 0;
+    text-align: center;
+    color: white;
+}
+
+.cupon p {
+    font-size: 19.2px;
+    font-weight: bold;
+    margin-bottom: 19.2px;
+}
+
+.cupon input {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    margin: 8px;
+    width: 250px;
+    max-width: 100%;
+}
+
+
+/*//////////////////////////////////////////////////////////////*/
+
+/* el footer */
+footer {
+    background-color: #f8f9fa;
+    border-top: 2px solid #e9ecef;
+    margin-top: 32px;
+}
+
+.mx-auto p-2 {
+    font-weight: bold;
+    color: #6235dc;
+    font-size: 19.2px;
+}
